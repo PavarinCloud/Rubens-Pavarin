@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "tecjustica": {
+      "type": "http",
+      "url": "https://tecjusticamcp-lite-production.up.railway.app/mcp",
+      "headers": {
+        "Authorization": "Bearer SEU_TOKEN_AQUI"
+      }
+    }
+  }
+}
